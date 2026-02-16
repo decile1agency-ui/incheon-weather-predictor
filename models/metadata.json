@@ -1,0 +1,43 @@
+{
+  "station": "LTAC",
+  "features": [
+    "morning_temp",
+    "morning_temp_max",
+    "morning_dewpoint_depression",
+    "morning_wind_speed",
+    "morning_gust",
+    "morning_wind_u",
+    "morning_wind_v",
+    "morning_cloud_score",
+    "morning_cloud_base",
+    "morning_precip",
+    "morning_pressure",
+    "day_of_year",
+    "prev_day_max",
+    "pressure_tendency",
+    "temp_trend"
+  ],
+  "target": "max_temp",
+  "cv_mae": 1.32,
+  "cv_rmse": 1.71,
+  "cv_r2": 0.973,
+  "n_samples": 1826,
+  "date_range": "2021-02-17 to 2026-02-16",
+  "importance": {
+    "morning_temp_max": 0.8726,
+    "morning_temp": 0.0778,
+    "prev_day_max": 0.023,
+    "morning_precip": 0.0073,
+    "morning_wind_u": 0.0033,
+    "morning_cloud_score": 0.0033,
+    "day_of_year": 0.0023,
+    "morning_cloud_base": 0.0022,
+    "morning_wind_v": 0.002,
+    "morning_dewpoint_depression": 0.002,
+    "morning_wind_speed": 0.002,
+    "temp_trend": 0.0016,
+    "morning_gust": 0.0006,
+    "morning_pressure": 0.0,
+    "pressure_tendency": 0.0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "morning_temp": 12.5,
+  "morning_temp_max": 14.000000000000002,
+  "morning_dewpoint_depression": 3.25,
+  "morning_wind_speed": 5.75,
+  "morning_gust": 0.0,
+  "morning_wind_u": -0.5614140354097457,
+  "morning_wind_v": -0.2813565245163981,
+  "morning_cloud_score": 0.75,
+  "morning_cloud_base": 40.0,
+  "morning_precip": 0.0,
+  "morning_pressure": NaN,
+  "day_of_year": 183.0,
+  "prev_day_max": 18.000000000000004,
+  "pressure_tendency": 0.0,
+  "temp_trend": 0.25
+}
